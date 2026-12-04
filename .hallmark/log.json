@@ -1,0 +1,56 @@
+[
+ {
+  "shape": "Letter (swapped to ruled lists)",
+  "theme": "ink",
+  "hero": "Banner",
+  "nav": "floating pill",
+  "footer": "statement",
+  "imagery": "photographs, library 1, muted",
+  "photos": [
+   "Construction_workers_in_Mexico.jpg"
+  ],
+  "entry": "hero",
+  "sections": [
+   "Hero",
+   "Rows",
+   "Index",
+   "Split",
+   "Well figure",
+   "Statement footer"
+  ],
+  "signature": "IGB works list with state pills",
+  "waived": [
+   "22"
+  ],
+  "prompt": "portafolio ingeniero industrial, moderno minimalista, marca IGB",
+  "date": "2026-12-04",
+  "mode": "build"
+ },
+ {
+  "shape": "Index-First",
+  "theme": "formwork",
+  "hero": "Ledge",
+  "nav": "banner over a retracting bar",
+  "footer": "colophon block",
+  "imagery": "photographs, library 2, mono",
+  "photos": [
+   "In-situ_concrete_pouring.jpg",
+   "Zimmermann_nagelt_Verschalung-20160531-RM-110839.jpg"
+  ],
+  "entry": "hero",
+  "sections": [
+   "Hero",
+   "Grid",
+   "Index",
+   "Split",
+   "Plate",
+   "Contact rows",
+   "Footer"
+  ],
+  "signature": "works index as a site board",
+  "waived": [],
+  "prompt": "portafolio ingeniero industrial, técnico minimalista",
+  "date": "2026-12-04",
+  "mode": "build"
+ }
+]
